@@ -996,9 +996,9 @@ dependencies = [
 
 [[package]]
 name = "itertools"
-version = "0.15.0"
+version = "0.16.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8b4baf93f58d4425749ca49a51c50ebab072c5df6994d08fed93541c331481dc"
+checksum = "de7aab33a5f321dcd218eee5771b2b5fab21fcc09c39b40b7e2adb8fd882bfe8"
 dependencies = [
  "either",
 ]
@@ -2238,7 +2238,7 @@ dependencies = [
  "font8x8",
  "futures",
  "indoc",
- "itertools 0.15.0",
+ "itertools 0.16.0",
  "ratatui",
  "ratatui-core",
  "ratatui-widgets",
@@ -2262,7 +2262,7 @@ version = "0.3.6"
 dependencies = [
  "color-eyre",
  "indoc",
- "itertools 0.15.0",
+ "itertools 0.16.0",
  "ratatui",
  "ratatui-core",
  "strum",
@@ -2274,7 +2274,7 @@ version = "0.2.4"
 dependencies = [
  "color-eyre",
  "crossterm 0.29.0",
- "itertools 0.15.0",
+ "itertools 0.16.0",
  "rand 0.10.4",
  "ratatui",
  "ratatui-core",
@@ -2304,7 +2304,7 @@ dependencies = [
  "color-eyre",
  "crossterm 0.29.0",
  "indoc",
- "itertools 0.15.0",
+ "itertools 0.16.0",
  "ratatui",
  "ratatui-core",
  "ratatui-macros",
