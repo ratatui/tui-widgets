@@ -53,7 +53,7 @@ jobs:
         with:
           toolchain: stable
       - name: Install release-plz
-        uses: taiki-e/install-action@062d82859d20a0f57c83c675991076a8024f2d02 # v2.91.1
+        uses: taiki-e/install-action@fa9a24974447b01f323a039fb99616ba813a2037 # v2.91.10
         with:
           tool: release-plz@0.3.150,cargo-semver-checks@0.45
       - name: Run release-plz (release-pr)
