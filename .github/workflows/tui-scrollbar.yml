@@ -54,7 +54,7 @@ jobs:
         with:
           toolchain: nightly
       - name: Install cargo-docs-rs
-        uses: taiki-e/install-action@062d82859d20a0f57c83c675991076a8024f2d02 # v2.91.1
+        uses: taiki-e/install-action@fa9a24974447b01f323a039fb99616ba813a2037 # v2.91.10
         with:
           tool: cargo-docs-rs
       - name: Cargo doc (docsrs)
