@@ -24,7 +24,7 @@ jobs:
           toolchain: nightly
           components: rustfmt
       - name: Cache Rust build artifacts
-        uses: Swatinem/rust-cache@eedcf2fb1c22f010a0eb66b92f378c110977f266 # v2
+        uses: Swatinem/rust-cache@40880b8e0c0c94957362ab1608d2c2b424e2f026 # v2
       - name: Run format check
         run: cargo fmt --all -- --check
 
@@ -78,7 +78,7 @@ jobs:
           toolchain: stable
           targets: thumbv8m.main-none-eabihf
       - name: Cache Rust build artifacts
-        uses: Swatinem/rust-cache@eedcf2fb1c22f010a0eb66b92f378c110977f266 # v2
+        uses: Swatinem/rust-cache@40880b8e0c0c94957362ab1608d2c2b424e2f026 # v2
       - name: Build tui-qrcode for a no_std target
         run: cargo build -p tui-qrcode --lib --target thumbv8m.main-none-eabihf
 
@@ -105,7 +105,7 @@ jobs:
           toolchain: ${{ matrix.toolchain }}
           components: clippy
       - name: Cache Rust build artifacts
-        uses: Swatinem/rust-cache@eedcf2fb1c22f010a0eb66b92f378c110977f266 # v2
+        uses: Swatinem/rust-cache@40880b8e0c0c94957362ab1608d2c2b424e2f026 # v2
       - name: Run clippy
         run: cargo +${{ matrix.toolchain }} clippy --all-targets --all-features --workspace -- -D warnings
 
@@ -122,7 +122,7 @@ jobs:
         with:
           toolchain: stable
       - name: Cache Rust build artifacts
-        uses: Swatinem/rust-cache@eedcf2fb1c22f010a0eb66b92f378c110977f266 # v2
+        uses: Swatinem/rust-cache@40880b8e0c0c94957362ab1608d2c2b424e2f026 # v2
       - name: Check all workspace targets
         run: cargo check --all-targets --all-features --workspace
 
@@ -163,7 +163,7 @@ jobs:
         with:
           toolchain: stable
       - name: Cache Rust build artifacts
-        uses: Swatinem/rust-cache@eedcf2fb1c22f010a0eb66b92f378c110977f266 # v2
+        uses: Swatinem/rust-cache@40880b8e0c0c94957362ab1608d2c2b424e2f026 # v2
       - name: Install cargo-semver-checks
         uses: taiki-e/install-action@fa9a24974447b01f323a039fb99616ba813a2037 # v2.91.10
         with:
@@ -184,7 +184,7 @@ jobs:
         with:
           toolchain: nightly
       - name: Cache Rust build artifacts
-        uses: Swatinem/rust-cache@eedcf2fb1c22f010a0eb66b92f378c110977f266 # v2
+        uses: Swatinem/rust-cache@40880b8e0c0c94957362ab1608d2c2b424e2f026 # v2
       - name: Build docs
         run: cargo doc --all-features --workspace
 
@@ -201,7 +201,7 @@ jobs:
         with:
           toolchain: 1.88.0
       - name: Cache Rust build artifacts
-        uses: Swatinem/rust-cache@eedcf2fb1c22f010a0eb66b92f378c110977f266 # v2
+        uses: Swatinem/rust-cache@40880b8e0c0c94957362ab1608d2c2b424e2f026 # v2
       - name: Check workspace on MSRV
         run: cargo check --all-features --workspace
 
